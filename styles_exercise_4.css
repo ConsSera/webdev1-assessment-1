@@ -1,0 +1,175 @@
+  body {
+    /* Set the background image for the body ,downloaded from google images */
+    background-image: url("exercise_4_files/sahale-glacier-campground-north-cascades-national-park-6000x4000-1075.jpg");
+    /*Make sure the background image covers the entire screen and is centered*/
+    background-size: cover;
+    background-position: center;
+
+  }
+
+  h1 {
+    /* Style for the main heading */
+    text-align: center;
+    font-size: 46px;
+    font-weight: 700;
+    margin-top: 20px;
+    margin-bottom: 20px;
+    color: rgb(0, 0, 0);
+  }
+
+  .hrefs-div {
+    /*Centered the links div*/
+    text-align: center;
+    margin-bottom: 10px;
+  }
+
+  .href-1,
+  /* Styled the links */
+  .href-2,
+  .href-3 {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 16px;
+    font-weight: 600;
+    color: rgb(0, 0, 0);
+    text-decoration: underline;
+    margin-left: 30px;
+  }
+
+  .href-1:hover,
+  /* Styled the hover effect for the links */
+  .href-2:hover,
+  .href-3:hover {
+    cursor: pointer;
+    color: azure;
+  }
+
+
+  .shopping-cart-button-div {
+    /* Made the shopping cart button inline-block and spaced it */
+    display: inline-block;
+    margin-left: 30px;
+  }
+
+  .href-2,
+  /* Added space between the links */
+  .href-3 {
+    margin-left: 30px;
+  }
+
+  .the-divider-div {
+    /* Centered the divider image */
+    text-align: center;
+    margin-bottom: 20px;
+  }
+
+  .print {
+    /* Gave the prints a shadow */
+    box-shadow: 0 0 5px gray;
+    transition: width 0.3s, box-shadow 0.3s;
+    /* Transition for smooth hover effect */
+  }
+
+  .print:hover {
+    /* Enlarged the prints and added a stronger shadow on hover */
+    width: 102%;
+    box-shadow: 0 0 10px gray;
+    cursor: default;
+  }
+
+  .print-info-grid {
+    /* Created a grid for the add to basket button and the print description */
+    display: grid;
+    grid-template-columns: 100px 5fr;
+  }
+
+  .print-description {
+    /* Styled the print descriptions */
+    font-family: Arial, Helvetica, sans-serif;
+    color: azure;
+    width: 100%;
+    margin-top: 0;
+    margin-bottom: 0;
+    vertical-align: top;
+    font-size: 16px;
+    font-weight: 600;
+
+  }
+
+  .print-description:hover {
+    /* Slight enlargement on hover for the descriptions */
+    font-size: 16.1px;
+    cursor: default;
+  }
+
+  .prints-grid {
+    /* Created the main grid for all of the prints */
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    column-gap: 20px;
+    row-gap: 40px;
+
+  }
+
+  .print-preview {
+    /* Gave each print preview container full width */
+    width: 100%;
+
+  }
+
+  .print {
+    /* Gave each print image full width */
+    width: 100%;
+    margin-bottom: 10px;
+  }
+
+  .basket-button {
+    /* Styled the basket button */
+    background-color:azure;
+    border: 1px solid black;
+
+  }
+
+  .basket-button:hover {
+    /* Styled the hover effect for the basket button */
+    background-color:rgb(200, 247, 247);
+    cursor: pointer;
+    border: 1.5px solid black;
+  }
+
+  .basket-button:active {
+    /* Styled the active effect for the basket button */
+    background-color: rgb(137, 252, 252)
+  }
+
+  button {
+    /* Styled the add to basket button */
+    background-color: rgb(255, 255, 255);
+    color: black;
+    border: 1px solid lightblue;
+    height: 34px;
+    width: 90px;
+    font-size: 11px;
+    border-radius: 17px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.2s, box-shadow 0.2s, border 0.2s, font-weight 0.2s, padding 0.2s, font-size 0.3s, color 0.2s;
+    /*Transition for smooth hover and active effects */
+    box-shadow: 0 0 5px gray;
+  }
+
+  button:hover {
+    /* Styled the hover effect for the add to basket button */
+    background-color: rgb(255, 255, 255);
+    border: 1.5px solid rgb(56, 144, 135);
+    font-weight: bolder;
+    box-shadow: 0 0 10px gray;
+    padding: 0%;
+    color: rgb(56, 144, 135);
+    font-size: 12.05px;
+  }
+
+  button:active {
+    /* Styled the active effect for the add to basket button */
+    background-color: rgb(56, 144, 135);
+    color: rgb(255, 255, 255);
+  }

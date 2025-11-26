@@ -1,0 +1,75 @@
+body {
+  background-color: rgba(158, 158, 158, 0.586);
+  /* light gray background like in the screenshot */
+}
+
+
+.main-section {
+  /* centered main section with white background */
+  background-color: white;
+  margin: 20px auto;
+  padding: 20px;
+  text-align: left;
+  font-family: Arial;
+  width: 500px;
+  border: transparent 1px;
+  border-radius: 20px;
+
+}
+
+.subsection {
+  /* styled subsection box with green background and white text */
+  background-color: rgb(55, 137, 14);
+  color: white;
+  text-align: left;
+  border: transparent 1px;
+  border-radius: 20px;
+  padding-left: 20px;
+  padding-top: 8px;
+  padding-bottom: 8px;
+  margin-bottom: 20px;
+}
+
+/*Styled the headers*/
+h1 {
+  text-align: center;
+  color: rgb(55, 137, 14);
+  font-size: 85px;
+  font-weight: 600;
+  font-family: 'Anton', sans-serif;
+  /* imported font from google fonts*/
+  margin-bottom: 0;
+  margin-top: 10px;
+}
+
+h2 {
+  font-family: 'Anton', sans-serif;
+  font-weight: 600;
+  text-align: center;
+  font-size: 45px;
+  margin-top: 0;
+  color: rgb(55, 137, 14);
+  margin-bottom: 0;
+
+}
+
+h3 {
+  font-family: 'Anton', sans-serif;
+  font-weight: 600;
+  font-size: 28px;
+  text-align: left;
+  color: white;
+  margin-bottom: 0;
+  margin-top: 10px;
+}
+
+p {
+  /* Styled paragraphs */
+  text-align: left;
+}
+
+.subsestion-paragraph {
+  /* styled paragraph inside subsection */
+  text-align: left;
+  width: 460px;
+}

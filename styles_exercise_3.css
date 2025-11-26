@@ -1,0 +1,101 @@
+.main-div {
+  /* styled the main div to centre of the page */
+  border: 1px transparent;
+  margin: 0 auto;
+  width: 720px;
+  background-color: rgb(225, 225, 225);
+  overflow-x: hidden;
+}
+
+
+h1 {
+  /* styled the main header */
+  text-align: center;
+  font-size: 65px;
+  margin-top: 10px;
+  margin-bottom: 10px;
+}
+
+.href-div {
+  /* aligned the links to the center */
+  text-align: center;
+  margin-bottom: 15px;
+}
+
+.href-1,
+.href-2 {
+  /* added space between them */
+  margin-left: 40px;
+}
+
+
+.paragraphs {
+  /* gave margin to the two paragraphs */
+  margin-left: 16px;
+  margin-right: 10px;
+
+}
+
+.cow-image img {
+  /*Gave the image the width and the shadow*/
+  width: 300px;
+  margin-left: 16px;
+  box-shadow: 0 0 5px gray
+}
+
+.cow-image {
+  /* floated the image div to the right */
+  float: right;
+  margin-right: 14px;
+}
+
+p {
+  /* removed the top margin from paragraphs */
+  margin-top: 0px;
+}
+
+.flex-box-1,
+.flex-box-2,
+.flex-box-3 {
+  /* created the flexbox, gave height to the rows*/
+  display: flex;
+  flex-direction: row;
+  height: 200px;
+}
+
+.video,
+.picture-1,
+.picture-2,
+.picture-3,
+.picture-4,
+.picture-5 {
+  /* gave all media a fixed height and object fit to cover*/
+  height: 200px;
+  object-fit: cover;
+}
+
+/* gave different widths to different media to make it look like the screenshot */
+.video {
+  width: 420px;
+}
+
+.picture-1 {
+  width: 280px;
+}
+
+
+.picture-2 {
+  width: 250px;
+}
+
+.picture-3 {
+  width: 450px;
+}
+
+.picture-4 {
+  width: 440px;
+}
+
+.picture-5 {
+  width: 260px;
+}

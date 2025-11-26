@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head> <!-- Head section with metadata and stylesheet link -->
+  <meta charset="UTF-8">
+  <meta name="description" content="Our Story">
+  <meta name="keywords" content="HTML,CSS,">
+  <meta name="author" content="Constantin">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Wondering Photographer</title>
+  <link rel="Stylesheet" href="styles_exercise_4.css"> <!-- Link to external CSS file -->
+</head>
+
+<body>
+  <h1>Copyright The Wondering Photographer 2018</h1>
+
+  <div class="hrefs-div"> <!-- Container for the hrefs,for easier styling -->
+    <a class="href-1" href="https://manchesterartgallery.org/" target="blank">Home</a>
+    <a class="href-2" href="https://manchesterartgallery.org/" target="blank">Blog</a>
+    <a class="href-3" href="https://manchesterartgallery.org/" target="blank">About me</a>
+
+    <div class="shopping-cart-button-div"> <!-- Div to contain the shopping cart button to make it inline-block -->
+
+      <button class="basket-button" onclick="alert('Welcome to the Checkout Page!')">
+        <!-- Shopping cart button class with onclick alert -->
+        <img src="exercise_4_files/shopping.svg" alt="Button Image" style="width: 25px; height: 25px;">
+        <!-- Image for the shopping cart button with inline styling -->
+      </button>
+
+    </div>
+
+  </div>
+
+  <div class="the-divider-div">
+    <img class="the-divider" src="exercise_4_files/TheDivider.png"> <!--The divider image -->
+  </div>
+
+  <div class="prints-grid">
+    <!--The grid that contains all of the prints,the descriptions,and the add to basket buttons-->
+
+    <div class="print-preview"> <!-- First print preview container -->
+
+      <div> <!-- Div to contain the print -->
+        <img class="print" src="exercise_4_files/OceanPhoto.jpg">
+      </div>
+
+      <div class="print-info-grid"> <!-- Grid to contain the add to basket button and print description -->
+
+        <div class="add-to-basket-button">
+          <button class="">Add to Basket</button>
+        </div>
+
+        <div class="print-info"> <!-- Div to contain the print description -->
+
+          <p class="print-description">
+            This was from a fabulous trip to the cost of Greenland with my family. The water was lovely- but very cold!
+          </p>
+        </div>
+
+      </div> <!-- End of print-info-grid -->
+
+    </div> <!-- End of first print preview container -->
+
+    <div class="print-preview"> <!-- Second print preview container -->
+
+      <div>
+        <img class="print" src="exercise_4_files/BridgePhoto.jpg">
+      </div>
+
+      <div class="print-info-grid">
+
+        <div class="add-to-basket-button">
+          <button>Add to Basket</button>
+        </div>
+
+        <div class="print-info">
+
+          <p class="print-description">
+            A picture of the Golden Gate Bridge. New York! New York!
+          </p>
+        </div>
+
+      </div>
+
+    </div>
+
+    <div class="print-preview"> <!-- Third print preview container -->
+
+      <div>
+        <img class="print" src="exercise_4_files/ValleyPhoto.jpg">
+      </div>
+
+      <div class="print-info-grid">
+
+        <div class="add-to-basket-button">
+          <button>Add to Basket</button>
+        </div>
+
+        <div class="print-info">
+
+          <p class="print-description">
+            Another great photo from Greenland. It's a river valley where a glacier used to be.
+          </p>
+        </div>
+
+      </div>
+
+    </div>
+
+    <div class="print-preview"> <!-- Fourth print preview container -->
+
+      <div>
+        <img class="print" src="exercise_4_files/WaterfallPhoto.jpg">
+      </div>
+
+      <div class="print-info-grid">
+
+        <div class="add-to-basket-button">
+          <button>Add to Basket</button>
+        </div>
+
+        <div class="print-info">
+
+          <p class="print-description">
+            The waterfall made such a lovely sound. I could have fallen asleep!
+          </p>
+        </div>
+
+      </div>
+
+    </div>
+
+  </div>
+
+
+</body>
+
+</html>
